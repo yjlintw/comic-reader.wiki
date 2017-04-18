@@ -9,6 +9,7 @@ Electron + Bulma.io + SASS + jQuery
 ## Dependencies (Production)
 ### CSS Frameworks
 #### Bulma.io
+#### Font Awesome
 
 ### Javascripts Library
 #### jQuery
@@ -39,3 +40,23 @@ Allows us to run all of the command above in parallel.
 
 I use the folder structure follows [this one](https://github.com/electron/electron-api-demos/blob/master/docs.md) on [electron/electron-api-demos](https://github.com/electron/electron-api-demos/):
 ![Folder Structure](https://github.com/electron/electron-api-demos/raw/master/assets/img/diagram.png)
+
+### assets
+This directory includes assets files for the app itself, including css, fonts, images, javascripts, and more.
+
+#### css folder
+Contains css files from other libraries, and the main.css which is compiled from the scss folder
+**Developers who wants to contributed to this project should avoid from writing .css directly, and use scss/sass instead**
+
+#### js
+Contains 3rd party javascripts library, such as jQuery
+
+#### icons
+Contains app icons. (It is not being used right now. The current setup in app.js is incorrect)
+
+### sections
+Contains html templates. These files is loaded to the index.html(or the app) by using the .js file under renderer-process
+
+#### chapter-entry.html
+A HTML template for one single entry that is used in chapter selector
+![Imgur](http://i.imgur.com/dTPhm72.png)
