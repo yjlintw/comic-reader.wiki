@@ -77,8 +77,11 @@ Values: {
 }
 ```
 **Comic Settings/Database**
+
 Basic structure:
 ```js
+// value inside <> needs to be replace with actual data
+// {} represent the data type of the value
 Key: "comic"
 Value: {
      "<host_name>" : {
@@ -99,20 +102,48 @@ Value: {
 }
 ```
 #### values.js
-
+A javascript object contains two Key-Value pairs
+```js
+{
+    hosts: {
+        "<host_path>": {
+            "name": "{String} <host_name>",
+            "parsers": "{Object} <host_parser>"
+        }
+    },
+    hostsname: {
+         "<host_name>" : {
+             "parsers": "{Object} <host_parser>"
+         }
+    }
+}
+```
 
 ### ViewModel
-#### content-loader.js
 #### search-controller.js
+Handle the search mechanism and notify the search-view to update its UI elements once the search results is returned by the server.
+
 #### subscriber.js
+Handle everything for the subscription. It owns view-controllers and models. It will notify the view-controllers to update UI elements.
+
+#### comic-parser.js
+Parsing information of a comic. Including chapters/episodes of a selected comic, and loading every single page for a selected chapter/episode.
+
 #### util.js
+Contains general utility codes
+
 #### load-after.js
+**!!!Important!!! - this file should be load last**
+Things todo after every single element is loaded. Right now it is used to switch the active panel to favorite view after everything is loaded, includes other scripts.
 
 ### View-Controller
-#### search-view.js
-#### favorite-view.js
-#### read-view.js
+#### content-loader.js
+Load the three different main views to index.html
+#### search-view.js, favorite-view.js, read-view.js
+controllers for the three different views
+
 #### view-switcher.js
+Associate with sidebar-view and the middle-panel (chapter-selector) under read view
 
 ## sections
 Contains html templates. These files is loaded to the index.html(or the app) by using the .js file under renderer-process
