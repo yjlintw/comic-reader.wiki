@@ -6,11 +6,6 @@ Electron + Bulma.io + SASS + jQuery
 - SASS     : [http://sass-lang.com/](http://sass-lang.com/)
 - jQuery   : [https://jquery.com/](https://jquery.com/)
 
-## Folder Structure
-
-I use the folder structure follows [this one](https://github.com/electron/electron-api-demos/blob/master/docs.md) on [electron/electron-api-demos](https://github.com/electron/electron-api-demos/):
-![Folder Structure](https://github.com/electron/electron-api-demos/raw/master/assets/img/diagram.png)
-
 ## Dependencies (Production)
 ### CSS Frameworks
 #### Bulma.io
@@ -27,3 +22,8 @@ I use the folder structure follows [this one](https://github.com/electron/electr
 ### livereloadx
 ### node-sass
 ### nodemon
+
+## Folder Structure
+
+I use the folder structure follows [this one](https://github.com/electron/electron-api-demos/blob/master/docs.md) on [electron/electron-api-demos](https://github.com/electron/electron-api-demos/):
+![Folder Structure](https://github.com/electron/electron-api-demos/raw/master/assets/img/diagram.png)
