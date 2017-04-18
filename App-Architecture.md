@@ -73,22 +73,22 @@ Values: {
 ```
 **Comic Settings/Database**
 Basic structure:
-```json
+```js
 Key: "comic"
 Value: {
-     <host name> : {
-         <comic_key>: {
-             "title": {String} <comic's name>,
-             "link" : {String} <URL to the comic page>
-             "thumbnail": {String} <URL to the cover photo>
-             "subscribed": {bool} <Whether the user subscribes the comic or not>,
-             "lastread" : {String} <Chapter name the user read last time>,
+     "<host_name>" : {
+         "<comic_key>" : {
+             "title": "{String}", // comic's name
+             "link" : "{String}", //URL to the comic page
+             "thumbnail": "{String}", // URL to the cover photo
+             "subscribed": "{bool}", //Whether the user subscribes the comic or not
+             "lastread" : "{String}", // Chapter name the user read last time
              "chapters": {
-                 <chapter_name> : {
-                     read: {bool} <Whether the user has read this chapter or not>
+                 "<chapter_name>" : {
+                     "read": "{bool}" // <Whether the user has read this chapter or not>
                  } 
-             }
-             "newestchapter":
+             },
+             "newestchapter": "{String}" // Chapter name of the newest chapter
         }
     }
 }
