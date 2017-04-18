@@ -41,3 +41,20 @@ The `package.json` sets this file as the `main` file.
 
 #### `package.json`
 This file is required when using `npm` and Electron.js. It contains details on the app: the author, dependencies, repository and points to `main.js` as the application's main process file.
+
+## Dependencies (Production)
+### CSS Frameworks
+#### Bulma.io
+
+### Javascripts Library
+#### jQuery
+
+### electron/node.js modules
+#### electron-settings
+#### requests
+
+## DevDependencies
+### concurrently
+### livereloadx
+### node-sass
+### nodemon
