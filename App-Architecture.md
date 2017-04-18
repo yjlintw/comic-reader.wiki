@@ -54,6 +54,45 @@ Contains 3rd party javascripts library, such as jQuery
 Contains app icons. (It is not being used right now. The current setup in app.js is incorrect)
 
 ## renderer-process
+The idea is to have Model View Controller separated. (Although it is not done perfectly, yet)
+
+### Model
+The database is right now store together with the general application settings at ~/Library/Application\ Support/Settings in JSON format.
+
+
+**Application Settings:**
+
+```json
+Key: "system"
+Values: {
+    "windowsize": {
+        "width": 800, 
+        "height": 600
+    }
+}
+```
+**Comic Settings/Database**
+Basic structure:
+```json
+Key: "comic"
+Value: {
+     <host name> : {
+         <comic_key>: {
+             "title": {String} <comic's name>,
+             "link" : {String} <URL to the comic page>
+             "thumbnail": {String} <URL to the cover photo>
+             "subscribed": {bool} <Whether the user subscribes the comic or not>,
+             "lastread" : {String} <Chapter name the user read last time>,
+             "chapters": {
+                 <chapter_name> : {
+                     read: {bool} <Whether the user has read this chapter or not>
+                 } 
+             }
+             "newestchapter":
+        }
+    }
+}
+```
 
 
 ## sections
