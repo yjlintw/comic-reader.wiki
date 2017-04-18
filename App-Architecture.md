@@ -54,9 +54,23 @@ Contains 3rd party javascripts library, such as jQuery
 #### icons
 Contains app icons. (It is not being used right now. The current setup in app.js is incorrect)
 
+### renderer-process
+
+
 ### sections
 Contains html templates. These files is loaded to the index.html(or the app) by using the .js file under renderer-process
 
 #### chapter-entry.html
-A HTML template for one single entry that is used in chapter selector
+A HTML template for one single entry that is used in chapter-selector under read-view
 ![Imgur](http://i.imgur.com/dTPhm72.png)
+
+#### favorite-entry.html
+A HTML template for one single entry that is used in favorite-view
+![Imgur](http://i.imgur.com/Ms9IIYa.png)
+
+#### favorite-view.html
+The HTML template for the whole favorite view
+
+#### page.html
+A HTML template for one single image under the read-view
+![Imgur](http://i.imgur.com/acaaQG6.png)
