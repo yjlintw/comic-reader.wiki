@@ -54,7 +54,12 @@ Contains 3rd party javascripts library, such as jQuery
 Contains app icons. (It is not being used right now. The current setup in app.js is incorrect)
 
 ## renderer-process
-The idea is to have Model View Controller separated. (Although it is not done perfectly, yet)
+The idea is to have Model View ViewModel (MVVM) separated. 
+(Although it is not done perfectly, yet. Right now some of my view-controller accessing the model directly, which should be fixed later)
+(Naming should be change either, I got this idea before I actually know MVVM.)
+
+![img](https://www.objc.io/images/issue-13/mvvm-b27768df.png)
+Where views are defined under the sections using .html files
 
 ### Model
 The database is right now store together with the general application settings at ~/Library/Application\ Support/Settings in JSON format.
@@ -93,7 +98,21 @@ Value: {
     }
 }
 ```
+#### values.js
 
+
+### ViewModel
+#### content-loader.js
+#### search-controller.js
+#### subscriber.js
+#### util.js
+#### load-after.js
+
+### View-Controller
+#### search-view.js
+#### favorite-view.js
+#### read-view.js
+#### view-switcher.js
 
 ## sections
 Contains html templates. These files is loaded to the index.html(or the app) by using the .js file under renderer-process
