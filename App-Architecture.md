@@ -13,15 +13,27 @@ Electron + Bulma.io + SASS + jQuery
 ### Javascripts Library
 #### jQuery
 
-### electron/node.js modules
+### Electron/node.js modules
 #### electron-settings
+Writing electron settings file in json format to ~/Library/Application\ Support/Setting (Mac) and "Not sure where" (Win and Linux).
+This plugin right now only supports writing to one single file. We might need to replace this one with another (for example, electron-config) later if we need to separate each comic's information to different files.
+
 #### requests
+Make http request
 
 ## DevDependencies
-### concurrently
 ### livereloadx
+Watches the file changes under the project folder, and trigger the app to refresh automatically.
+
 ### node-sass
+Compiles SASS files to CSS.
+
 ### nodemon
+Watches the SASS files, and execute node-sass if any of the SASS file changes.
+
+### concurrently
+Allows us to run all of the command above in parallel.
+
 
 ## Folder Structure
 
