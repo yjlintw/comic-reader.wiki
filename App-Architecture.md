@@ -6,64 +6,64 @@ Electron + Bulma.io + SASS + jQuery
 - SASS     : [http://sass-lang.com/](http://sass-lang.com/)
 - jQuery   : [https://jquery.com/](https://jquery.com/)
 
-## Dependencies (Production)
-### CSS Frameworks
-#### Bulma.io
-#### Font Awesome
+# Dependencies (Production)
+## CSS Frameworks
+### Bulma.io
+### Font Awesome
 
-### Javascripts Library
-#### jQuery
+## Javascripts Library
+### jQuery
 
-### Electron/node.js modules
-#### electron-settings
+## Electron/node.js modules
+### electron-settings
 Writing electron settings file in json format to ~/Library/Application\ Support/Setting (Mac) and "Not sure where" (Win and Linux).
 This plugin right now only supports writing to one single file. We might need to replace this one with another (for example, electron-config) later if we need to separate each comic's information to different files.
 
-#### requests
+### requests
 Make http request
 
-## DevDependencies
-### livereloadx
+# DevDependencies
+## livereloadx
 Watches the file changes under the project folder, and trigger the app to refresh automatically.
 
-### node-sass
+## node-sass
 Compiles SASS files to CSS.
 
-### nodemon
+## nodemon
 Watches the SASS files, and execute node-sass if any of the SASS file changes.
 
-### concurrently
+## concurrently
 Allows us to run all of the command above in parallel.
 
 
-## Folder Structure
-
+# Folder Structure
 I use the folder structure follows [this one](https://github.com/electron/electron-api-demos/blob/master/docs.md) on [electron/electron-api-demos](https://github.com/electron/electron-api-demos/):
 ![Folder Structure](https://github.com/electron/electron-api-demos/raw/master/assets/img/diagram.png)
 
-### assets
+## assets
 This directory includes assets files for the app itself, including css, fonts, images, javascripts, and more.
 
-#### css folder
+### css folder
 Contains css files from other libraries, and the main.css which is compiled from the scss folder
 **Developers who wants to contributed to this project should avoid from writing .css directly, and use scss/sass instead**
 
-#### js
+### js
 Contains 3rd party javascripts library, such as jQuery
 
-#### icons
+### icons
 Contains app icons. (It is not being used right now. The current setup in app.js is incorrect)
 
-### renderer-process
+## renderer-process
 
 
-### sections
+## sections
 Contains html templates. These files is loaded to the index.html(or the app) by using the .js file under renderer-process
 
-#### chapter-entry.html
-A HTML template for one single entry that is used in chapter-selector under read-view
-![Imgur](http://i.imgur.com/dTPhm72.png)
+### Sidebar
+#### sidebar.html
 
+### Favorite View
+--
 #### favorite-entry.html
 A HTML template for one single entry that is used in favorite-view
 ![Imgur](http://i.imgur.com/Ms9IIYa.png)
@@ -71,6 +71,20 @@ A HTML template for one single entry that is used in favorite-view
 #### favorite-view.html
 The HTML template for the whole favorite view
 
+### Read View
+--
+#### chapter-entry.html
+A HTML template for one single entry that is used in chapter-selector under read-view
+![Imgur](http://i.imgur.com/dTPhm72.png)
+
 #### page.html
 A HTML template for one single image under the read-view
 ![Imgur](http://i.imgur.com/acaaQG6.png)
+
+#### read-view.html
+The HTML template for the whole read view
+
+### Search View
+--
+#### search-result-entry.html
+#### search-view.html
