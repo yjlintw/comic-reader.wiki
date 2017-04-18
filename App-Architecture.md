@@ -87,4 +87,8 @@ The HTML template for the whole read view
 ### Search View
 --
 #### search-result-entry.html
+A HTML template for one single search result
+![Imgur](http://i.imgur.com/wqEmz6l.png)
+
 #### search-view.html
+The HTML template for the whole search view
