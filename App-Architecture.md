@@ -37,7 +37,7 @@ Allows us to run all of the command above in parallel.
 
 
 # Folder Structure
-I use the folder structure follows [this one](https://github.com/electron/electron-api-demos/blob/master/docs.md) on [electron/electron-api-demos](https://github.com/electron/electron-api-demos/). The `main.js` is replaced with `app.js` (we can change it back later) in the root folder (main/app.js needs to be in the root folder, other system-realted `.js` that is reuired by `main/app.js` should be placed under `main-process` folder). Currently there is no `main-process` folder.
+I use the folder structure follows [this one](https://github.com/electron/electron-api-demos/blob/master/docs.md) on [electron/electron-api-demos](https://github.com/electron/electron-api-demos/). The `main.js` is replaced with `app.js` (we can change it back later) in the root folder (according to the guidelines, main/app.js needs to be in the root folder, other system-realted `.js` that is reuired by `main/app.js` should be placed under `main-process` folder). Currently there is no `main-process` folder.
 ![Folder Structure](https://github.com/electron/electron-api-demos/raw/master/assets/img/diagram.png)
 
 ## assets
