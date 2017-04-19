@@ -22,6 +22,12 @@ This plugin right now only supports writing to one single file. We might need to
 ### requests
 Make http request
 
+## [Async](https://github.com/caolan/async)
+Async utilities for node and the browser
+
+## [node-schedule](https://github.com/node-schedule/node-schedule)
+Schedule tasks that needs to be executed repeatedly
+
 # DevDependencies
 ## livereloadx
 Watches the file changes under the project folder, and trigger the app to refresh automatically.
