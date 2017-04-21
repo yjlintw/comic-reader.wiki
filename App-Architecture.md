@@ -13,6 +13,7 @@ Electron + Bulma.io + SASS + jQuery
 
 ## Javascripts Library
 ### jQuery
+### TongWen (customized to fit node.js)
 
 ## Electron/node.js modules
 ### electron-settings
@@ -27,6 +28,10 @@ Async utilities for node and the browser
 
 ## [node-schedule](https://github.com/node-schedule/node-schedule)
 Schedule tasks that needs to be executed repeatedly
+
+## node-notifier
+
+## node-schedule
 
 # DevDependencies
 ## livereloadx
