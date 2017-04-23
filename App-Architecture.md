@@ -72,11 +72,11 @@ The idea is to have Model View ViewModel (MVVM) separated.
 (Although it is not done perfectly, yet. Right now some of my view-controller accessing the model directly, which should be fixed later)
 (Naming should be change either, I got this idea before I actually know MVVM.)
 
-**This is the diagram from [www.objc.op](https://www.objc.io/issues/13-architecture/mvvm/) :**
+**This is the diagram from [www.objc.op](https://www.objc.io/issues/13-architecture/mvvm/) :**  
 ![img](https://www.objc.io/images/issue-13/mvvm-b27768df.png)  
 
 **Our current implementations looks like the following diagram:**
-![img](http://i.imgur.com/0VJ2OgE.png)
+![img](http://i.imgur.com/Ujm9m6X.png)
 Where views are defined under the sections using .html files
 
 ### Model
