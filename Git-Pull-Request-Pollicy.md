@@ -30,11 +30,11 @@ new-feature> git push origin new-feature
 ### 4. Before making the Pull-Request, make sure your new-feature branch is still in-sync with upstream master
 ```bash
 new-feature> git fetch upstream
-new-feature> git rebase upstream/master (There might be conflict at this point)
-<resolve conflict>
+new-feature> git rebase upstream/master # There might be conflict at this point
+# <resolve conflict>
 new-feature> git add .
 new-feature> git rebase --continue
-<until there is no conflict, and the rebase is done>
+# <until there is no conflict, and the rebase is done>
 new-feature> git push origin new-feature
 ```
 
